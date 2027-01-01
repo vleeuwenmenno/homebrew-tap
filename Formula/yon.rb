@@ -1,8 +1,8 @@
 class Yon < Formula
   desc "Remote terminal for slow, lossy and distant links"
   homepage "https://github.com/vleeuwenmenno/yon"
-  url "https://github.com/vleeuwenmenno/yon/releases/download/v0.4.0/yon-0.4.0-macos-universal.tar.gz"
-  sha256 "8263fc501a82585030be5d4b9133102fc98733efb25c3e62d1b13f392a1dba0a"
+  url "https://github.com/vleeuwenmenno/yon/releases/download/v0.5.0/yon-0.5.0-macos-universal.tar.gz"
+  sha256 "0c19ae22b3bd15629cac4de3312c80d5d42386c06cc4b4d5e519c8a4197bc986"
   license "GPL-3.0-only"
 
   depends_on :macos
